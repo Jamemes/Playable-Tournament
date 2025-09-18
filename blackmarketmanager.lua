@@ -1,1 +1,0 @@
-function BlackMarketManager:max_progress() end
